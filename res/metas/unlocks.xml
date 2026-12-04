@@ -1,0 +1,244 @@
+<unlocks>
+    <!-- Common -->
+    <group id="starshard">
+        <conditions>
+            <condition required="mvz2:starshard" />
+        </conditions>
+    </group>
+    <group id="almanac">
+        <conditions>
+            <condition required="mvz2:level.halloween_5" />
+        </conditions>
+    </group>
+    <group id="trigger">
+        <conditions>
+            <condition required="mvz2:trigger" />
+        </conditions>
+    </group>
+    <group id="store">
+        <conditions>
+            <condition required="mvz2:level.dream_5" />
+        </conditions>
+    </group>
+    <group id="gensokyo">
+        <conditions>
+            <condition requiredGroups="mvz2:chapter_finished.dream" />
+        </conditions>
+    </group>
+    <group id="music_room">
+        <conditions>
+            <condition required="mvz2:level.castle_5" />
+        </conditions>
+    </group>
+    <group id="command_block">
+        <conditions>
+            <condition requiredGroups="mvz2:contraption.command_block" />
+        </conditions>
+    </group>
+    <group id="arcade">
+        <conditions>
+            <condition required="mvz2:level.mausoleum_6" />
+        </conditions>
+    </group>
+    <group id="hp_bar">
+        <conditions>
+            <condition required="mvz2:satori_detector" />
+        </conditions>
+    </group>
+    <group id="game_completed">
+        <conditions>
+            <condition requiredGroups="mvz2:chapter_finished.mountain" />
+        </conditions>
+    </group>
+
+    <!-- Chapters -->
+    <group id="chapter.halloween"><conditions><condition required="mvz2:level.prologue" /></conditions></group>
+    <group id="chapter.dream"><conditions><condition required="mvz2:entered_dream" /></conditions></group>
+    <group id="chapter.castle"><conditions><condition required="mvz2:entered_castle" /></conditions></group>
+    <group id="chapter.mausoleum"><conditions><condition required="mvz2:entered_mausoleum" /></conditions></group>
+    <group id="chapter.ship"><conditions><condition required="mvz2:entered_ship" /></conditions></group>
+    <group id="chapter.palace"><conditions><condition required="mvz2:entered_palace" /></conditions></group>
+    <group id="chapter.mountain"><conditions><condition required="mvz2:entered_mountain" /></conditions></group>
+
+    <group id="chapter_finished.halloween"><conditions><condition required="mvz2:level.halloween_11" /></conditions></group>
+    <group id="chapter_finished.dream"><conditions><condition required="mvz2:level.dream_11" /></conditions></group>
+    <group id="chapter_finished.castle"><conditions><condition required="mvz2:level.castle_11" /></conditions></group>
+    <group id="chapter_finished.mausoleum"><conditions><condition required="mvz2:level.mausoleum_11" /></conditions></group>
+    <group id="chapter_finished.ship"><conditions><condition required="mvz2:level.ship_11" /></conditions></group>
+    <group id="chapter_finished.palace"><conditions><condition required="mvz2:level.palace_11" /></conditions></group>
+    <group id="chapter_finished.mountain"><conditions><condition required="mvz2:level.mountain_11" /></conditions></group>
+
+    <!-- Halloween Contraptions -->
+    <group id="contraption.small_dispenser"><conditions><condition required="mvz2:level.halloween_1" /></conditions></group>
+    <group id="contraption.moonlight_sensor"><conditions><condition required="mvz2:level.halloween_2" /></conditions></group>
+    <group id="contraption.glowstone"><conditions><condition required="mvz2:level.halloween_3" /></conditions></group>
+    <group id="contraption.punchton"><conditions><condition required="mvz2:level.halloween_4" /></conditions></group>
+    <group id="contraption.tnt"><conditions><condition required="mvz2:level.halloween_6" /></conditions></group>
+    <group id="contraption.soul_furnace"><conditions><condition required="mvz2:level.halloween_7" /></conditions></group>
+    <group id="contraption.silvenser"><conditions><condition required="mvz2:level.halloween_8" /></conditions></group>
+    <group id="contraption.magichest"><conditions><condition required="mvz2:level.halloween_9" /></conditions></group>
+
+    <!-- Dream Contraptions -->
+    <group id="contraption.lily_pad"><conditions><condition required="mvz2:level.dream_1" /></conditions></group>
+    <group id="contraption.drivenser"><conditions><condition required="mvz2:level.dream_2" /></conditions></group>
+    <group id="contraption.gravity_pad"><conditions><condition required="mvz2:level.dream_3" /></conditions></group>
+    <group id="contraption.vortex_hopper"><conditions><condition required="mvz2:level.dream_4" /></conditions></group>
+    <group id="contraption.pistenser"><conditions><condition required="mvz2:level.dream_6" /></conditions></group>
+    <group id="contraption.totenser"><conditions><condition required="mvz2:level.dream_7" /></conditions></group>
+    <group id="contraption.dream_crystal"><conditions><condition required="mvz2:level.dream_8" /></conditions></group>
+    <group id="contraption.dream_silk"><conditions><condition required="mvz2:level.dream_9" /></conditions></group>
+
+    <!-- Castle Contraptions -->
+    <group id="contraption.wooden_dropper"><conditions><condition required="mvz2:level.castle_1" /></conditions></group>
+    <group id="contraption.spike_block"><conditions><condition required="mvz2:level.castle_2" /></conditions></group>
+    <group id="contraption.stone_dropper"><conditions><condition required="mvz2:level.castle_3" /></conditions></group>
+    <group id="contraption.stone_shield"><conditions><condition required="mvz2:level.castle_4" /></conditions></group>
+    <group id="contraption.golden_apple"><conditions><condition required="mvz2:level.castle_6" /></conditions></group>
+    <group id="contraption.thunder_drum"><conditions><condition required="mvz2:level.castle_7" /></conditions></group>
+    <group id="contraption.tesla_coil"><conditions><condition required="mvz2:level.castle_8" /></conditions></group>
+    <group id="contraption.giant_bowl"><conditions><condition required="mvz2:level.castle_9" /></conditions></group>
+    
+    <!-- Mausoleum Contraptions -->
+    <group id="contraption.note_block"><conditions><condition required="mvz2:level.mausoleum_1" /></conditions></group>
+    <group id="contraption.lightning_orb"><conditions><condition required="mvz2:level.mausoleum_2" /></conditions></group>
+    <group id="contraption.splitenser"><conditions><condition required="mvz2:level.mausoleum_3" /></conditions></group>
+    <group id="contraption.devourer"><conditions><condition required="mvz2:level.mausoleum_4" /></conditions></group>
+    <group id="contraption.hellfire"><conditions><condition required="mvz2:level.mausoleum_6" /></conditions></group>
+    <group id="contraption.necrotombstone"><conditions><condition required="mvz2:level.mausoleum_7" /></conditions></group>
+    <group id="contraption.black_hole_bomb"><conditions><condition required="mvz2:level.mausoleum_8" /></conditions></group>
+    <group id="contraption.desire_pot"><conditions><condition required="mvz2:level.mausoleum_9" /></conditions></group>
+    
+    <!-- Ship Contraptions -->
+    <group id="contraption.gunpowder_barrel"><conditions><condition required="mvz2:level.ship_1" /></conditions></group>
+    <group id="contraption.triplenser"><conditions><condition required="mvz2:level.ship_2" /></conditions></group>
+    <group id="contraption.firework_dispenser"><conditions><condition required="mvz2:level.ship_3" /></conditions></group>
+    <group id="contraption.repeatenser"><conditions><condition required="mvz2:level.ship_4" /></conditions></group>
+    <group id="contraption.beacon"><conditions><condition required="mvz2:level.ship_6" /></conditions></group>
+    <group id="contraption.wooden_fan"><conditions><condition required="mvz2:level.ship_7" /></conditions></group>
+    <group id="contraption.elastic_cloud"><conditions><condition required="mvz2:level.ship_8" /></conditions></group>
+    <group id="contraption.jeweled_pagoda"><conditions><condition required="mvz2:level.ship_9" /></conditions></group>
+    
+    <!-- Palace Contraptions -->
+    <group id="contraption.transfenser"><conditions><condition required="mvz2:level.palace_1" /></conditions></group>
+    <group id="contraption.gravelpult"><conditions><condition required="mvz2:level.palace_2" /></conditions></group>
+    <group id="contraption.cursed_candle"><conditions><condition required="mvz2:level.palace_3" /></conditions></group>
+    <group id="contraption.stone_eye"><conditions><condition required="mvz2:level.palace_4" /></conditions></group>
+    <group id="contraption.cooling_cell"><conditions><condition required="mvz2:level.palace_6" /></conditions></group>
+    <group id="contraption.amethyst_pylon"><conditions><condition required="mvz2:level.palace_7" /></conditions></group>
+    <group id="contraption.nuke"><conditions><condition required="mvz2:level.palace_8" /></conditions></group>
+    <group id="contraption.nether_reactor_core"><conditions><condition required="mvz2:level.palace_9" /></conditions></group>
+    
+    <!-- Mountain Contraptions -->
+    <group id="contraption.maplewheel"><conditions><condition required="mvz2:level.mountain_1" /></conditions></group>
+    <group id="contraption.ejector"><conditions><condition required="mvz2:level.mountain_2" /></conditions></group>
+    <group id="contraption.teleporter"><conditions><condition required="mvz2:level.mountain_3" /></conditions></group>
+    <group id="contraption.onbashira"><conditions><condition required="mvz2:level.mountain_4" /></conditions></group>
+    <group id="contraption.freezenser"><conditions><condition required="mvz2:level.mountain_6" /></conditions></group>
+    <group id="contraption.autotrap"><conditions><condition required="mvz2:level.mountain_7" /></conditions></group>
+    <group id="contraption.nesting_tnt"><conditions><condition required="mvz2:level.mountain_8" /></conditions></group>
+    <group id="contraption.loan_sign"><conditions><condition required="mvz2:level.mountain_9" /></conditions></group>
+
+    <!-- Upgrade Contraptions -->
+    <group id="contraption.infectenser"><conditions><condition required="mvz2:contraption.infectenser" /></conditions></group>
+    <group id="contraption.force_pad"><conditions><condition required="mvz2:contraption.force_pad" /></conditions></group>
+    <group id="contraption.golden_dropper"><conditions><condition required="mvz2:contraption.golden_dropper" /></conditions></group>
+    <group id="contraption.skyward_beacon"><conditions><condition required="mvz2:contraption.skyward_beacon" /></conditions></group>
+    <group id="contraption.prismatic_pylon"><conditions><condition required="mvz2:contraption.prismatic_pylon" /></conditions></group>
+
+    <!-- Old Upgrade Contraptions -->
+    <group id="contraption.high_frequency_pulse_dispenser"><conditions><condition required="mvz2:level.ship_5" /></conditions></group>
+    <group id="contraption.cat_tl_mk_ii"><conditions><condition required="mvz2:level.mountain_5" /></conditions></group>
+    <group id="contraption.diamond_spikes"><conditions><condition required="mvz2:level.castle_5" /></conditions></group>
+    <group id="contraption.brick_cannon"><conditions><condition required="mvz2:level.palace_5" /></conditions></group>
+    <group id="contraption.command_block"><conditions><condition required="mvz2:level.mausoleum_5" /></conditions></group>
+
+
+    <!-- Prologue Enemies -->
+    <group id="enemy.zombie"><conditions always="true"/></group>
+    <group id="enemy.flag_zombie"><conditions always="true"/></group>
+    <group id="enemy.leather_capped_zombie"><conditions always="true"/></group>
+    <group id="enemy.iron_helmetted_zombie"><conditions always="true"/></group>
+    <group id="enemy.diamond_helmetted_zombie"><conditions><condition required="mvz2:level.palace_2" /></conditions></group>
+
+    <!-- Halloween Enemies -->
+    <group id="enemy.skeleton"><conditions><condition required="mvz2:level.halloween_1" /></conditions></group>
+    <group id="enemy.gargoyle"><conditions><condition required="mvz2:level.halloween_2" /></conditions></group>
+    <group id="enemy.ghost"><conditions><condition required="mvz2:level.halloween_3" /></conditions></group>
+    <group id="enemy.mummy"><conditions><condition required="mvz2:level.halloween_6" /></conditions></group>
+    <group id="enemy.necromancer"><conditions><condition required="mvz2:level.halloween_8" /></conditions></group>
+
+    <!-- Dream Enemies -->
+    <group id="enemy.spider"><conditions><condition required="mvz2:level.dream_1" /></conditions></group>
+    <group id="enemy.cave_spider"><conditions><condition required="mvz2:level.dream_3" /></conditions></group>
+    <group id="enemy.ghast"><conditions><condition required="mvz2:level.dream_6" /></conditions></group>
+    <group id="enemy.mother_terror"><conditions><condition required="mvz2:level.dream_8" /></conditions></group>
+    <group id="enemy.parasite_terror"><conditions><condition required="mvz2:level.dream_9" /></conditions></group>
+
+    <!-- Castle Enemies -->
+    <group id="enemy.mesmerizer"><conditions><condition required="mvz2:level.castle_1" /></conditions></group>
+    <group id="enemy.berserker"><conditions><condition required="mvz2:level.castle_3" /></conditions></group>
+    <group id="enemy.dullahan"><conditions><condition required="mvz2:level.castle_6" /></conditions></group>
+    <group id="enemy.hell_chariot"><conditions><condition required="mvz2:level.castle_8" /></conditions></group>
+    <group id="enemy.anubisand"><conditions><condition required="mvz2:level.castle_9" /></conditions></group>
+
+    <!-- Mausoleum Enemies -->
+    <group id="enemy.reflective_barrier_zombie"><conditions><condition required="mvz2:level.mausoleum_1" /></conditions></group>
+    <group id="enemy.talisman_zombie"><conditions><condition required="mvz2:level.mausoleum_3" /></conditions></group>
+    <group id="enemy.wicked_hermit_zombie"><conditions><condition required="mvz2:level.mausoleum_3" /></conditions></group>
+    <group id="enemy.shikaisen_zombie"><conditions><condition required="mvz2:level.mausoleum_6" /></conditions></group>
+    <group id="enemy.emperor_zombie"><conditions><condition required="mvz2:level.mausoleum_8" /></conditions></group>
+
+    <!-- Ship Enemies -->
+    <group id="enemy.undead_flying_object"><conditions><condition required="mvz2:level.ship_1" /></conditions></group>
+    <group id="enemy.zombie_cloud"><conditions><condition required="mvz2:level.ship_3" /></conditions></group>
+    <group id="enemy.cannoneer_zombie"><conditions><condition required="mvz2:level.ship_6" /></conditions></group>
+    <group id="enemy.cannonball_zombie"><conditions><condition required="mvz2:level.ship_7" /></conditions></group>
+    <group id="enemy.pop_captain"><conditions><condition required="mvz2:level.ship_8" /></conditions></group>
+
+    <!-- Palace Enemies -->
+    <group id="enemy.shadow_cell"><conditions><condition required="mvz2:level.palace_1" /></conditions></group>
+    <group id="enemy.skeleton_statue"><conditions><condition required="mvz2:level.palace_3" /></conditions></group>
+    <group id="enemy.hacker"><conditions><condition required="mvz2:level.palace_6" /></conditions></group>
+    <group id="enemy.zombie_cat"><conditions><condition required="mvz2:level.palace_8" /></conditions></group>
+    <group id="enemy.wisp_fly"><conditions><condition required="mvz2:level.palace_9" /></conditions></group>
+
+    <!-- Mountain Enemies -->
+    <group id="enemy.bubble_gun_gurgle"><conditions><condition required="mvz2:level.mountain_1" /></conditions></group>
+    <group id="enemy.hookshot_drowned"><conditions><condition required="mvz2:level.mountain_3" /></conditions></group>
+    <group id="enemy.zombinator"><conditions><condition required="mvz2:level.mountain_7" /></conditions></group>
+    <group id="enemy.axolotl_suit"><conditions><condition required="mvz2:level.mountain_8" /></conditions></group>
+    <group id="enemy.axolotl_suit_pilot"><conditions><condition required="mvz2:level.mountain_9" /></conditions></group>
+    
+    <!-- Store -->
+    <group id="product.obsidian_first_aid"><conditions><condition required="mvz2:level.mausoleum_5" /></conditions></group>
+
+    <!-- Ship Artifacts -->
+    <group id="artifact.cow_horn"><conditions><condition required="mvz2:artifact.cow_horn" /></conditions></group>
+
+    <!-- Mountain Artifacts -->
+    <group id="artifact.bunbunmaru_newspaper"><conditions><condition required="mvz2:level.mountain_4" /></conditions></group>
+    <group id="artifact.lily_platform"><conditions><condition required="mvz2:artifact.lily_platform" /></conditions></group>
+    <group id="artifact.extending_arm"><conditions><condition required="mvz2:level.mountain_11" /></conditions></group>
+    <group id="artifact.krakens_tentacle"><conditions><condition required="mvz2:artifact.krakens_tentacle" /></conditions></group>
+    <group id="artifact.gale_leaf"><conditions><condition required="mvz2:artifact.gale_leaf" /></conditions></group>
+
+    <!-- Curses -->
+    <group id="curse.the_creatures_brain"><conditions><condition required="mvz2:level.halloween_11" /></conditions></group>
+    <group id="curse.nightmares_tentacle"><conditions><condition required="mvz2:level.dream_11" /></conditions></group>
+    <group id="curse.withers_skull"><conditions><condition required="mvz2:level.castle_11" /></conditions></group>
+    <group id="curse.the_giants_flesh"><conditions><condition required="mvz2:level.mausoleum_11" /></conditions></group>
+    <group id="curse.red_dragons_scale"><conditions><condition required="mvz2:level.ship_11" /></conditions></group>
+    <group id="curse.locked_chests_chains"><conditions><condition required="mvz2:level.palace_11" /></conditions></group>
+    <group id="curse.krakens_backplate"><conditions><condition required="mvz2:level.mountain_11" /></conditions></group>
+    <group id="curses">
+        <conditions>
+            <condition requiredGroups="mvz2:curse.the_creatures_brain" />
+            <condition requiredGroups="mvz2:curse.nightmares_tentacle" />
+            <condition requiredGroups="mvz2:curse.withers_skull" />
+            <condition requiredGroups="mvz2:curse.the_giants_flesh" />
+            <condition requiredGroups="mvz2:curse.red_dragons_scale" />
+            <condition requiredGroups="mvz2:curse.locked_chests_chains" />
+            <condition requiredGroups="mvz2:curse.krakens_backplate" />
+        </conditions>
+    </group>
+</unlocks>

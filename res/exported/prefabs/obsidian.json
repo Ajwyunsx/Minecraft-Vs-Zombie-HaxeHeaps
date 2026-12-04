@@ -1,0 +1,128 @@
+{
+  "name": "obsidian",
+  "nodes": [
+    {
+      "path": "Collider",
+      "name": "Collider",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "Body",
+      "name": "Body",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/obsidian.png",
+        "fileId": "-242657119",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "ArmoredBody",
+      "name": "ArmoredBody",
+      "active": false,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/obsidian.png",
+        "fileId": "751217537",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": []
+}

@@ -1,0 +1,44 @@
+{
+  "name": "dispenser_shoot",
+  "sampleRate": 60.0,
+  "stopTime": 0.5,
+  "loopTime": true,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/HeadRoot",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": -0.1,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "t": 0.3,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/ParticleFlash",
+      "attribute": "m_IsActive",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 0.5,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

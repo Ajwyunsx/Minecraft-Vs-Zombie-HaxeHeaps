@@ -1,0 +1,22 @@
+{
+  "name": "furnace_idle",
+  "sampleRate": 60.0,
+  "stopTime": 0.0,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "attribute": "index",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

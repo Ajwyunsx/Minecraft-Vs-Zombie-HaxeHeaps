@@ -1,0 +1,104 @@
+{
+  "name": "fragment",
+  "nodes": [
+    {
+      "path": "Plane",
+      "name": "Plane",
+      "active": true,
+      "pos": [
+        0.0,
+        -0.16,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": [
+    {
+      "looping": 0.0,
+      "lengthInSec": 1.0,
+      "ShapeModule.angle": 15.0,
+      "ForceModule.y.scalar": -5.0,
+      "ShapeModule.radius.value": 0.16,
+      "InitialModule.startSize.scalar": 0.1,
+      "InitialModule.startSpeed.scalar": 2.0,
+      "EmissionModule.rateOverTime.scalar": 0.0,
+      "InitialModule.startLifetime.scalar": 1.0,
+      "InitialModule.startSpeed.minScalar": 1.0
+    }
+  ]
+}

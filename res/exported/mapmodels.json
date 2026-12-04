@@ -1,0 +1,2105 @@
+{
+  "castle": {
+    "sprites": [
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/castle/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "giant_bowl",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          4.68,
+          -1.09,
+          0.0
+        ]
+      },
+      {
+        "name": "GoldenApple",
+        "pos": [
+          1.22,
+          12.0,
+          0.0
+        ],
+        "definitionId": "golden_apple"
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          9.7,
+          -0.45,
+          0.0
+        ]
+      },
+      {
+        "name": "wooden_dropper",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "thunder_drum",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "StoneShield",
+        "pos": [
+          8.4,
+          6.7,
+          0.0
+        ],
+        "definitionId": "stone_shield"
+      },
+      {
+        "name": "castle",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          0.99,
+          -5.75,
+          0.0
+        ]
+      },
+      {
+        "name": "StoneDropper",
+        "pos": [
+          4.5,
+          4.1,
+          0.0
+        ],
+        "definitionId": "stone_dropper"
+      },
+      {
+        "name": "tesla_coil",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "WoodenDropper",
+        "pos": [
+          -4.48,
+          -1.36,
+          0.0
+        ],
+        "definitionId": "wooden_dropper"
+      },
+      {
+        "name": "golden_apple",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          7.81,
+          3.26,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          11.94,
+          0.91,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          6.46,
+          -2.42,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          -7.77,
+          -0.77,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          3.18,
+          5.89,
+          0.0
+        ]
+      },
+      {
+        "name": "ThunderDrum2",
+        "pos": [
+          2.34,
+          -1.09,
+          0.0
+        ],
+        "definitionId": "thunder_drum"
+      },
+      {
+        "name": "SpikeBlock",
+        "pos": [
+          -5.43,
+          -2.2,
+          0.0
+        ],
+        "definitionId": "spike_block"
+      },
+      {
+        "name": "TeslaCoil",
+        "pos": [
+          8.4,
+          6.7,
+          0.0
+        ],
+        "definitionId": "tesla_coil"
+      },
+      {
+        "name": "ThunderDrum1",
+        "pos": [
+          -2.31,
+          1.55,
+          0.0
+        ],
+        "definitionId": "thunder_drum"
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          -11.9,
+          1.56,
+          0.0
+        ]
+      },
+      {
+        "name": "stone_shield",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton11",
+        "pos": [
+          -0.94,
+          8.24,
+          0.0
+        ]
+      },
+      {
+        "name": "GiantBow",
+        "pos": [
+          0.0,
+          -1.68,
+          0.0
+        ],
+        "definitionId": "giant_bowl"
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          -3.14,
+          -3.41,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          3.23,
+          -4.39,
+          0.0
+        ]
+      },
+      {
+        "name": "stone_dropper",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "spike_block",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "thunder_drum",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "dream": {
+    "sprites": [],
+    "instances": [
+      {
+        "name": "dream",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "dream_base": {
+    "sprites": [
+      {
+        "name": "Sleepenser",
+        "pos": [
+          -10.0,
+          -8.0,
+          0.0
+        ],
+        "sprite": "map/dream/sleepenser.png",
+        "sortingOrder": 10
+      },
+      {
+        "name": "Small",
+        "pos": [
+          -9.0,
+          -7.0,
+          0.0
+        ],
+        "sprite": "map/dream/bubble.png",
+        "sortingOrder": 10
+      },
+      {
+        "name": "MeridanBlue",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/dream/apollo_meridian_blue.png",
+        "sortingOrder": 0
+      },
+      {
+        "name": "Medium",
+        "pos": [
+          -7.0,
+          -6.0,
+          0.0
+        ],
+        "sprite": "map/dream/bubble.png",
+        "sortingOrder": 10
+      },
+      {
+        "name": "MeridanRed",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/dream/apollo_meridian_red.png",
+        "sortingOrder": 0
+      },
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          1.2,
+          0.0
+        ],
+        "sprite": "map/dream/map.png",
+        "sortingOrder": 100
+      },
+      {
+        "name": "Largest",
+        "pos": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "sprite": "map/dream/bubble.png",
+        "sortingOrder": 10
+      }
+    ],
+    "instances": [
+      {
+        "name": "MapButton11",
+        "pos": [
+          -0.28,
+          0.02,
+          0.0
+        ]
+      },
+      {
+        "name": "dream_base",
+        "pos": [
+          3.08,
+          0.58,
+          0.0
+        ]
+      },
+      {
+        "name": "totenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          -0.28,
+          1.14,
+          0.0
+        ]
+      },
+      {
+        "name": "vortex_hopper",
+        "pos": [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      },
+      {
+        "name": "dream_crystal",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          1.96,
+          1.14,
+          0.0
+        ]
+      },
+      {
+        "name": "Key",
+        "pos": [
+          1.15,
+          2.68,
+          0.0
+        ]
+      },
+      {
+        "name": "VortexHopper",
+        "pos": [
+          3.173,
+          -1.257,
+          0.0
+        ],
+        "definitionId": "vortex_hopper"
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          -0.28,
+          -1.1,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          0.83,
+          0.58,
+          0.0
+        ]
+      },
+      {
+        "name": "Drivenser",
+        "pos": [
+          -1.85,
+          3.37,
+          0.0
+        ],
+        "definitionId": "drivenser"
+      },
+      {
+        "name": "Pistenser",
+        "pos": [
+          -0.32,
+          1.74,
+          0.0
+        ],
+        "definitionId": "pistenser"
+      },
+      {
+        "name": "lily_pad",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "GravityPad",
+        "pos": [
+          -2.38,
+          1.63,
+          0.0
+        ],
+        "definitionId": "gravity_pad"
+      },
+      {
+        "name": "drivenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          -1.4,
+          -0.54,
+          0.0
+        ]
+      },
+      {
+        "name": "Totenser",
+        "pos": [
+          -5.58,
+          -0.03,
+          0.0
+        ],
+        "definitionId": "totenser"
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          -1.4,
+          0.58,
+          0.0
+        ]
+      },
+      {
+        "name": "NightmareBox",
+        "pos": [
+          -4.0,
+          -0.4,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          1.96,
+          0.02,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          0.83,
+          -0.54,
+          0.0
+        ]
+      },
+      {
+        "name": "LilyPad",
+        "pos": [
+          0.11,
+          -2.39,
+          0.0
+        ],
+        "definitionId": "lily_pad"
+      },
+      {
+        "name": "gravity_pad",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "DreamCrystal",
+        "pos": [
+          -4.45,
+          0.49,
+          0.0
+        ],
+        "definitionId": "dream_crystal"
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          -2.52,
+          -1.1,
+          0.0
+        ]
+      },
+      {
+        "name": "pistenser",
+        "pos": [
+          0.0,
+          1.7,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          3.08,
+          0.58,
+          0.0
+        ]
+      },
+      {
+        "name": "dream_silk",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "DreamSilk",
+        "pos": [
+          -9.8,
+          -7.99,
+          0.0
+        ],
+        "definitionId": "dream_silk"
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          -2.52,
+          0.02,
+          0.0
+        ]
+      }
+    ]
+  },
+  "gensokyo": {
+    "sprites": [
+      {
+        "name": "Map",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/gensokyo/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "Palace",
+        "pos": [
+          -0.001,
+          0.814,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/palace.png",
+        "unlockGroup": "chapter.palace",
+        "definitionId": "pin_palace"
+      },
+      {
+        "name": "Mausoleum",
+        "pos": [
+          -0.85,
+          -2.43,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/mausoleum.png",
+        "unlockGroup": "chapter.mausoleum",
+        "definitionId": "pin_mausoleum"
+      },
+      {
+        "name": "Dream",
+        "pos": [
+          -2.7,
+          1.5,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/dream.png",
+        "unlockGroup": "chapter.dream",
+        "definitionId": "pin_dream"
+      },
+      {
+        "name": "gensokyo",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Castle",
+        "pos": [
+          -0.76,
+          2.09,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/castle.png",
+        "unlockGroup": "chapter.castle",
+        "definitionId": "pin_castle"
+      },
+      {
+        "name": "Mountain",
+        "pos": [
+          -1.508,
+          0.41,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/mountain.png",
+        "unlockGroup": "chapter.palace",
+        "definitionId": "pin_mountain"
+      },
+      {
+        "name": "Kourindou",
+        "pos": [
+          0.75,
+          -0.39,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/kourindou.png",
+        "unlockGroup": "store",
+        "definitionId": "pin_kourindou"
+      },
+      {
+        "name": "Ship",
+        "pos": [
+          0.82,
+          1.97,
+          0.0
+        ],
+        "sprite": "map/gensokyo/pins/ship.png",
+        "unlockGroup": "chapter.ship",
+        "definitionId": "pin_ship"
+      },
+      {
+        "name": "Halloween",
+        "pos": [
+          -3.5,
+          1.5,
+          0.0
+        ],
+        "unlockGroup": "chapter.halloween",
+        "definitionId": "pin_halloween"
+      }
+    ]
+  },
+  "halloween": {
+    "sprites": [
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          1.2,
+          0.0
+        ],
+        "sprite": "map/halloween/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "MapButton11",
+        "pos": [
+          5.44,
+          0.37,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          4.32,
+          -0.18,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          -5.8,
+          0.37,
+          0.0
+        ]
+      },
+      {
+        "name": "SmallDispenser",
+        "pos": [
+          0.17,
+          0.96,
+          0.0
+        ],
+        "definitionId": "small_dispenser"
+      },
+      {
+        "name": "TNT",
+        "pos": [
+          -4.0,
+          0.58,
+          0.0
+        ],
+        "definitionId": "tnt"
+      },
+      {
+        "name": "halloween",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Magichest",
+        "pos": [
+          4.37,
+          0.73,
+          0.0
+        ],
+        "definitionId": "magichest"
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          -1.28,
+          -0.75,
+          0.0
+        ]
+      },
+      {
+        "name": "Key",
+        "pos": [
+          5.63,
+          1.4,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          -0.16,
+          -0.19,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          0.96,
+          0.38,
+          0.0
+        ]
+      },
+      {
+        "name": "Glowstone",
+        "pos": [
+          -1.39,
+          0.28,
+          0.0
+        ],
+        "definitionId": "glowstone"
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          2.08,
+          0.94,
+          0.0
+        ]
+      },
+      {
+        "name": "silvenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          0.08,
+          -0.89,
+          0.0
+        ]
+      },
+      {
+        "name": "moonlight_sensor",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          3.2,
+          0.37,
+          0.0
+        ]
+      },
+      {
+        "name": "Silvenser",
+        "pos": [
+          1.026,
+          3.266,
+          0.0
+        ],
+        "definitionId": "silvenser"
+      },
+      {
+        "name": "small_dispenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          -2.38,
+          -1.31,
+          0.0
+        ]
+      },
+      {
+        "name": "glowstone",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "soul_furnace",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "KeyArrow",
+        "pos": [
+          5.63,
+          2.04,
+          0.0
+        ]
+      },
+      {
+        "name": "Punchton",
+        "pos": [
+          3.173,
+          -1.257,
+          0.0
+        ],
+        "definitionId": "punchton"
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          -3.54,
+          -0.76,
+          0.0
+        ]
+      },
+      {
+        "name": "MoonlightSensor",
+        "pos": [
+          -0.32,
+          3.11,
+          0.0
+        ],
+        "definitionId": "moonlight_sensor"
+      },
+      {
+        "name": "SoulFurnace",
+        "pos": [
+          -1.41,
+          1.02,
+          0.0
+        ],
+        "definitionId": "soul_furnace"
+      },
+      {
+        "name": "tnt",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          -4.64,
+          -0.18,
+          0.0
+        ]
+      },
+      {
+        "name": "punchton",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "magichest",
+        "pos": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "index": 5,
+        "sprite": "entity/contraption/magichest.png"
+      }
+    ]
+  },
+  "mausoleum": {
+    "sprites": [
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/mausoleum/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "devourer",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "lightning_orb",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Necrotombstone",
+        "pos": [
+          -4.2,
+          0.73,
+          0.0
+        ],
+        "definitionId": "necrotombstone"
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          -4.53,
+          -2.05,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          -5.65,
+          -2.61,
+          0.0
+        ]
+      },
+      {
+        "name": "hellfire",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Splitenser",
+        "pos": [
+          5.87,
+          0.74,
+          0.0
+        ],
+        "definitionId": "splitenser"
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          3.31,
+          1.87,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          2.19,
+          1.31,
+          0.0
+        ]
+      },
+      {
+        "name": "mausoleum",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "DesirePot",
+        "pos": [
+          -4.49,
+          2.16,
+          0.0
+        ],
+        "definitionId": "desire_pot"
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          -3.41,
+          -1.49,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          -2.29,
+          -0.93,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          -0.05,
+          0.19,
+          0.0
+        ]
+      },
+      {
+        "name": "necrotombstone",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "desire_pot",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Devourer",
+        "pos": [
+          5.6,
+          -0.62,
+          0.0
+        ],
+        "definitionId": "devourer"
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          -1.17,
+          -0.37,
+          0.0
+        ]
+      },
+      {
+        "name": "NoteBlock",
+        "pos": [
+          0.85,
+          3.26,
+          0.0
+        ],
+        "definitionId": "note_block"
+      },
+      {
+        "name": "BlackHoleBomb",
+        "pos": [
+          -2.23,
+          3.3,
+          0.0
+        ],
+        "definitionId": "black_hole_bomb"
+      },
+      {
+        "name": "black_hole_bomb",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Hellfire",
+        "pos": [
+          3.36,
+          -1.75,
+          0.0
+        ],
+        "definitionId": "hellfire"
+      },
+      {
+        "name": "MapButton11",
+        "pos": [
+          5.55,
+          2.99,
+          0.0
+        ]
+      },
+      {
+        "name": "note_block",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          1.07,
+          0.75,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          -7.89,
+          -3.73,
+          0.0
+        ]
+      },
+      {
+        "name": "LightningOrb",
+        "pos": [
+          0.85,
+          -1.76,
+          0.0
+        ],
+        "definitionId": "lightning_orb"
+      },
+      {
+        "name": "splitenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          4.43,
+          2.43,
+          0.0
+        ]
+      }
+    ]
+  },
+  "mountain": {
+    "sprites": [
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/mountain/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "nesting_tnt",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "freezenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Onbashira",
+        "pos": [
+          -4.26,
+          3.14,
+          0.0
+        ],
+        "definitionId": "onbashira"
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          4.89,
+          -2.88,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          2.85,
+          -6.3,
+          0.0
+        ]
+      },
+      {
+        "name": "mountain",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          1.63,
+          -0.96,
+          0.0
+        ]
+      },
+      {
+        "name": "LoanSign",
+        "pos": [
+          -0.28,
+          3.0,
+          0.0
+        ],
+        "definitionId": "loan_sign"
+      },
+      {
+        "name": "onbashira",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          5.705,
+          -3.36,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          4.08,
+          -2.4,
+          0.0
+        ]
+      },
+      {
+        "name": "maplewheel",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Teleporter",
+        "pos": [
+          15.96,
+          -0.5,
+          0.0
+        ],
+        "definitionId": "teleporter"
+      },
+      {
+        "name": "ejector",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          0.81,
+          -0.48,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton11",
+        "pos": [
+          8.15,
+          -4.8,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          3.26,
+          -1.92,
+          0.0
+        ]
+      },
+      {
+        "name": "autotrap",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Autotrap",
+        "pos": [
+          -2.64,
+          -10.81,
+          0.0
+        ],
+        "definitionId": "autotrap"
+      },
+      {
+        "name": "NestingTNT",
+        "pos": [
+          13.14,
+          -2.28,
+          0.0
+        ],
+        "definitionId": "nesting_tnt"
+      },
+      {
+        "name": "Onbashira2",
+        "pos": [
+          -2.17,
+          4.12,
+          0.0
+        ],
+        "definitionId": "onbashira"
+      },
+      {
+        "name": "Leaves",
+        "pos": [
+          0.0,
+          13.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Ejector",
+        "pos": [
+          -4.64,
+          4.71,
+          0.0
+        ],
+        "definitionId": "ejector"
+      },
+      {
+        "name": "Freezenser",
+        "pos": [
+          -7.42,
+          2.68,
+          0.0
+        ],
+        "definitionId": "freezenser"
+      },
+      {
+        "name": "loan_sign",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "teleporter",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          7.335,
+          -4.32,
+          0.0
+        ]
+      },
+      {
+        "name": "onbashira",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Maplewheel",
+        "pos": [
+          0.52,
+          -7.37,
+          0.0
+        ],
+        "definitionId": "maplewheel"
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          6.52,
+          -3.84,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          2.45,
+          -1.44,
+          0.0
+        ]
+      }
+    ]
+  },
+  "nightmare": {
+    "sprites": [],
+    "instances": [
+      {
+        "name": "nightmare",
+        "pos": [
+          -1.46,
+          -1.65,
+          0.0
+        ],
+        "sprite": "map/dream/nightmare_box_open.png"
+      }
+    ]
+  },
+  "palace": {
+    "sprites": [
+      {
+        "name": "Land",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sprite": "map/palace/map.png",
+        "sortingOrder": 0
+      }
+    ],
+    "instances": [
+      {
+        "name": "MapButton1",
+        "pos": [
+          3.23,
+          -3.8,
+          0.0
+        ]
+      },
+      {
+        "name": "stone_eye",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "StoneEye",
+        "pos": [
+          -6.816,
+          -7.876,
+          0.0
+        ],
+        "definitionId": "stone_eye"
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          1.92,
+          -5.55,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          2.6,
+          -4.52,
+          0.0
+        ]
+      },
+      {
+        "name": "palace",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          1.16,
+          -3.02,
+          0.0
+        ]
+      },
+      {
+        "name": "NetherReactorCore",
+        "pos": [
+          14.51,
+          -9.82,
+          0.0
+        ],
+        "definitionId": "nether_reactor_core"
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          3.51,
+          -5.57,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          0.53,
+          -5.59,
+          0.0
+        ]
+      },
+      {
+        "name": "CursedCandle1",
+        "pos": [
+          -2.437,
+          -4.737,
+          0.0
+        ],
+        "definitionId": "cursed_candle"
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          2.72,
+          -3.0,
+          0.0
+        ]
+      },
+      {
+        "name": "cursed_candle",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton11",
+        "pos": [
+          4.08,
+          -4.22,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          0.54,
+          -4.89,
+          0.0
+        ]
+      },
+      {
+        "name": "amethyst_pylon",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "AmethystPylon",
+        "pos": [
+          7.33,
+          7.48,
+          0.0
+        ],
+        "definitionId": "amethyst_pylon"
+      },
+      {
+        "name": "Nuke",
+        "pos": [
+          10.4,
+          -9.54,
+          0.0
+        ],
+        "definitionId": "nuke"
+      },
+      {
+        "name": "CursedCandle2",
+        "pos": [
+          1.093,
+          -6.508,
+          0.0
+        ],
+        "definitionId": "cursed_candle"
+      },
+      {
+        "name": "nuke",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "transfenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "gravelpult",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "cursed_candle",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Gravelpult",
+        "pos": [
+          -6.67,
+          -0.84,
+          0.0
+        ],
+        "definitionId": "gravelpult"
+      },
+      {
+        "name": "CoolingCell",
+        "pos": [
+          14.521,
+          -9.785,
+          0.0
+        ],
+        "definitionId": "cooling_cell"
+      },
+      {
+        "name": "nether_reactor_core",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          5.68,
+          -4.48,
+          0.0
+        ]
+      },
+      {
+        "name": "Transfenser",
+        "pos": [
+          -4.96,
+          2.83,
+          0.0
+        ],
+        "definitionId": "transfenser"
+      },
+      {
+        "name": "cooling_cell",
+        "pos": [
+          0.0,
+          0.6,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          5.64,
+          -5.28,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          0.57,
+          -4.06,
+          0.0
+        ]
+      }
+    ]
+  },
+  "ship": {
+    "sprites": [
+      {
+        "name": "Ship",
+        "pos": [
+          0.0,
+          1.2,
+          0.0
+        ],
+        "sprite": "map/ship/ship.png",
+        "sortingOrder": 0
+      },
+      {
+        "name": "EndShip",
+        "pos": [
+          15.0,
+          -10.0,
+          0.0
+        ],
+        "sprite": "map/ship/end_ship.png",
+        "sortingOrder": 100
+      },
+      {
+        "name": "Sky",
+        "pos": [
+          0.0,
+          1.2,
+          0.0
+        ],
+        "sprite": "level/ship/sky.png",
+        "sortingOrder": -1000
+      }
+    ],
+    "instances": [
+      {
+        "name": "triplenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton10",
+        "pos": [
+          -8.02,
+          -8.52,
+          0.0
+        ]
+      },
+      {
+        "name": "wooden_fan",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "ship",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Repeatenser",
+        "pos": [
+          -2.81,
+          -8.1,
+          0.0
+        ],
+        "definitionId": "repeatenser"
+      },
+      {
+        "name": "Beacon",
+        "pos": [
+          5.2,
+          16.0,
+          0.0
+        ],
+        "definitionId": "beacon"
+      },
+      {
+        "name": "jeweled_pagoda",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "GunpowderBarrel",
+        "pos": [
+          2.78,
+          -2.33,
+          0.0
+        ],
+        "definitionId": "gunpowder_barrel"
+      },
+      {
+        "name": "Triplenser",
+        "pos": [
+          -7.28,
+          -5.85,
+          0.0
+        ],
+        "definitionId": "triplenser"
+      },
+      {
+        "name": "MapButton8",
+        "pos": [
+          -5.78,
+          -7.4,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton2",
+        "pos": [
+          2.14,
+          -4.48,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton9",
+        "pos": [
+          -6.9,
+          -7.96,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton7",
+        "pos": [
+          -4.66,
+          -6.84,
+          0.0
+        ]
+      },
+      {
+        "name": "beacon",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "JeweledPagoda",
+        "pos": [
+          -16.54,
+          -11.52,
+          0.0
+        ],
+        "definitionId": "jeweled_pagoda"
+      },
+      {
+        "name": "MapButton1",
+        "pos": [
+          3.26,
+          -3.92,
+          0.0
+        ]
+      },
+      {
+        "name": "WoodenFan",
+        "pos": [
+          9.85,
+          1.3,
+          0.0
+        ],
+        "definitionId": "wooden_fan"
+      },
+      {
+        "name": "elastic_cloud",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButtonEndless",
+        "pos": [
+          11.76,
+          2.35,
+          0.0
+        ]
+      },
+      {
+        "name": "firework_dispenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "gunpowder_barrel",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "repeatenser",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "ElasticCloud",
+        "pos": [
+          -10.74,
+          0.85,
+          0.0
+        ],
+        "definitionId": "elastic_cloud"
+      },
+      {
+        "name": "MapButton11",
+        "pos": [
+          -9.14,
+          -9.08,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton5",
+        "pos": [
+          -1.22,
+          -6.16,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton3",
+        "pos": [
+          1.02,
+          -5.04,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton6",
+        "pos": [
+          -2.34,
+          -6.72,
+          0.0
+        ]
+      },
+      {
+        "name": "MapButton4",
+        "pos": [
+          -0.1,
+          -5.6,
+          0.0
+        ]
+      },
+      {
+        "name": "FireworkDispenser",
+        "pos": [
+          -0.85,
+          -4.38,
+          0.0
+        ],
+        "definitionId": "firework_dispenser"
+      }
+    ]
+  }
+}

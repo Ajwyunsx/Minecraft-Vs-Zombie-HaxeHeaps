@@ -1,0 +1,207 @@
+{
+  "name": "dispenser",
+  "nodes": [
+    {
+      "path": "Pillar",
+      "name": "Pillar",
+      "active": true,
+      "pos": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "HeadRoot",
+      "name": "HeadRoot",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "HeadRoot/Head",
+      "name": "Head",
+      "active": true,
+      "pos": [
+        0.0,
+        0.099999994,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "HeadRoot/Head/Sprite",
+      "name": "Sprite",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/dispenser.png",
+        "fileId": "207085780836861793",
+        "sortingOrder": 1,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Pillar/Sprite",
+      "name": "Sprite",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/dispenser.png",
+        "fileId": "3811260836624084633",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Collider",
+      "name": "Collider",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": [
+    {
+      "looping": 0.0,
+      "lengthInSec": 0.5,
+      "ShapeModule.radius.value": 0.05,
+      "InitialModule.startSize.scalar": 0.16,
+      "InitialModule.startSpeed.scalar": 0.0,
+      "EmissionModule.rateOverTime.scalar": 0.0,
+      "InitialModule.startLifetime.scalar": 0.5,
+      "EmissionModule.m_Bursts.Array.data[0].countCurve.scalar": 1.0
+    }
+  ]
+}

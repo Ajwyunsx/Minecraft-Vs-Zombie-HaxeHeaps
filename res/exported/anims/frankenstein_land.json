@@ -1,0 +1,234 @@
+{
+  "name": "frankenstein_land",
+  "sampleRate": 60.0,
+  "stopTime": 0.33333334,
+  "loopTime": true,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.7,
+          "z": 0.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.82,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": -0.061,
+          "y": 0.814,
+          "z": 0.0
+        },
+        {
+          "t": 0.33333,
+          "x": -0.03,
+          "y": 0.89,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.006,
+          "y": 0.76,
+          "z": 0.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.04,
+          "y": 0.82,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [
+    {
+      "path": "Root/Center/Main/InnerUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -40.49
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -25.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg/InnerLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 49.211
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 25.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 29.421
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg/OuterLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -33.457
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/Head",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 80.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 80.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm/InnerLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -50.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -50.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 100.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 100.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm/OuterLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -15.0
+        },
+        {
+          "t": 0.33333,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -15.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

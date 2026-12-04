@@ -1,0 +1,26 @@
+{
+  "name": "furnace_work",
+  "sampleRate": 60.0,
+  "stopTime": 0.25,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "attribute": "index",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 0.25,
+          "v": 3.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

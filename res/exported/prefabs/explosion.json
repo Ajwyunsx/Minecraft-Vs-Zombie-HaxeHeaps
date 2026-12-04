@@ -1,0 +1,120 @@
+{
+  "name": "explosion",
+  "nodes": [
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": [
+    {
+      "looping": 0.0,
+      "lengthInSec": 1.0,
+      "ShapeModule.angle": 15.0,
+      "ForceModule.y.scalar": -5.0,
+      "ShapeModule.radius.value": 0.6,
+      "UVModule.sprites.Array.size": 16.0,
+      "InitialModule.startSize.scalar": 0.3,
+      "InitialModule.startSpeed.scalar": 0.0,
+      "InitialModule.startSize.minScalar": 0.15,
+      "EmissionModule.rateOverTime.scalar": 0.0,
+      "InitialModule.startLifetime.scalar": 0.5,
+      "InitialModule.startSpeed.minScalar": 0.0,
+      "EmissionModule.m_Bursts.Array.data[0].countCurve.scalar": 5.0
+    },
+    {
+      "looping": 0.0,
+      "lengthInSec": 1.0,
+      "ShapeModule.angle": 15.0,
+      "ForceModule.y.scalar": 5.0,
+      "ShapeModule.radius.value": 0.16,
+      "UVModule.sprites.Array.size": 8.0,
+      "InitialModule.startSize.scalar": 0.1,
+      "InitialModule.startSpeed.scalar": 10.0,
+      "EmissionModule.rateOverTime.scalar": 0.0,
+      "InitialModule.startLifetime.scalar": 1.0,
+      "EmissionModule.m_Bursts.Array.data[0].countCurve.scalar": 5.0
+    }
+  ]
+}

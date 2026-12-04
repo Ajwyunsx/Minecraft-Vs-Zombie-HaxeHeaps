@@ -1,0 +1,122 @@
+{
+  "name": "frankenstein_shock",
+  "sampleRate": 60.0,
+  "stopTime": 0.0,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/Head",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm/InnerLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm/OuterLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg/InnerLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg/OuterLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

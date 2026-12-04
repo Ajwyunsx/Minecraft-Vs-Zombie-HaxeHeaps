@@ -1,0 +1,312 @@
+{
+  "name": "frankenstein_jump",
+  "sampleRate": 60.0,
+  "stopTime": 0.75,
+  "loopTime": false,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.82,
+          "z": 0.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.746,
+          "z": 0.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.746,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": -0.03,
+          "y": 0.89,
+          "z": 0.0
+        },
+        {
+          "t": 0.5,
+          "x": -0.03,
+          "y": 0.816,
+          "z": 0.0
+        },
+        {
+          "t": 0.75,
+          "x": -0.03,
+          "y": 0.816,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.04,
+          "y": 0.82,
+          "z": 0.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.04,
+          "y": 0.746,
+          "z": 0.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.04,
+          "y": 0.746,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [
+    {
+      "path": "Root/Center/Main/InnerUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -25.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -36.269
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -36.269
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/InnerUpperLeg/InnerLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 25.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 36.197
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 36.197
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 18.839
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 18.839
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterUpperLeg/OuterLowerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -19.302
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -19.302
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/Head",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 80.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 91.091
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 91.091
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/InnerArmController/InnerUpperArm/InnerLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -50.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -50.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -50.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 100.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 109.06701
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 109.06701
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArmController/OuterUpperArm/OuterLowerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -15.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -15.0
+        },
+        {
+          "t": 0.75,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -15.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

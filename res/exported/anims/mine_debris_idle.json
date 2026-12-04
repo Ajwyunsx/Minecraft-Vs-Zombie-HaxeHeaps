@@ -1,0 +1,44 @@
+{
+  "name": "mine_debris_idle",
+  "sampleRate": 60.0,
+  "stopTime": 1.0,
+  "loopTime": false,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/Boom",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.5,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/Boom",
+      "attribute": "m_Color.a",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 1.0,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

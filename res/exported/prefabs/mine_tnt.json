@@ -1,0 +1,262 @@
+{
+  "name": "mine_tnt",
+  "nodes": [
+    {
+      "path": "Dirt/Sprite",
+      "name": "Sprite",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/mine_dirt.png",
+        "fileId": "-1830890523",
+        "sortingOrder": 10,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Collider",
+      "name": "Collider",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "Body",
+      "name": "Body",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/mine_tnt_body.png",
+        "fileId": "21300000",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Plane",
+      "name": "Plane",
+      "active": true,
+      "pos": [
+        0.0,
+        -0.05,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "Body/Plate",
+      "name": "Plate",
+      "active": true,
+      "pos": [
+        0.0,
+        0.22,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/contraption/pressure_plate.png",
+        "fileId": "21300000",
+        "sortingOrder": 1,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Dirt",
+      "name": "Dirt",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "",
+        "fileId": "0",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Dirt/Mask",
+      "name": "Mask",
+      "active": true,
+      "pos": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": [
+    {
+      "looping": 0.0,
+      "lengthInSec": 0.5,
+      "ForceModule.y.scalar": -5.0,
+      "ShapeModule.radius.value": 0.24,
+      "UVModule.sprites.Array.size": 5.0,
+      "InitialModule.startSize.scalar": 0.1,
+      "InitialModule.startSpeed.scalar": 2.0,
+      "EmissionModule.rateOverTime.scalar": 30.0,
+      "InitialModule.startLifetime.scalar": 1.0
+    }
+  ]
+}

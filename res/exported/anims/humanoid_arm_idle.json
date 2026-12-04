@@ -1,0 +1,58 @@
+{
+  "name": "humanoid_arm_idle",
+  "sampleRate": 60.0,
+  "stopTime": 2.0,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [
+    {
+      "path": "Root/Center/Main/Body/InnerArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -5.0
+        },
+        {
+          "t": 2.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/Body/OuterArm",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -5.0
+        },
+        {
+          "t": 2.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

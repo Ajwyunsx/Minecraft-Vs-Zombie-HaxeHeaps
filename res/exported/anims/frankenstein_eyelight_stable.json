@@ -1,0 +1,70 @@
+{
+  "name": "frankenstein_eyelight_stable",
+  "sampleRate": 60.0,
+  "stopTime": 4.3333335,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/Body/Head/EyeLight",
+      "attribute": "m_IsActive",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        },
+        {
+          "t": 0.16667,
+          "v": 1.0
+        },
+        {
+          "t": 0.33333,
+          "v": 0.0
+        },
+        {
+          "t": 0.5,
+          "v": 1.0
+        },
+        {
+          "t": 0.66667,
+          "v": 0.0
+        },
+        {
+          "t": 0.83333,
+          "v": 1.0
+        },
+        {
+          "t": 1.33333,
+          "v": 0.0
+        },
+        {
+          "t": 1.83333,
+          "v": 1.0
+        },
+        {
+          "t": 2.33333,
+          "v": 0.0
+        },
+        {
+          "t": 2.83333,
+          "v": 1.0
+        },
+        {
+          "t": 3.33333,
+          "v": 0.0
+        },
+        {
+          "t": 3.83333,
+          "v": 1.0
+        },
+        {
+          "t": 4.33333,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

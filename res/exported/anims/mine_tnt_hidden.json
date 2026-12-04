@@ -1,0 +1,34 @@
+{
+  "name": "mine_tnt_hidden",
+  "sampleRate": 60.0,
+  "stopTime": 0.0,
+  "loopTime": true,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": -0.32,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Dirt/Sprite",
+      "attribute": "index",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

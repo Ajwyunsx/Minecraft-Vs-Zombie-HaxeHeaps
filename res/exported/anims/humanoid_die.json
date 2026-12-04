@@ -1,0 +1,29 @@
+{
+  "name": "humanoid_die",
+  "sampleRate": 60.0,
+  "stopTime": 0.5,
+  "loopTime": false,
+  "positionCurves": [],
+  "eulerCurves": [
+    {
+      "path": "Root",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -90.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

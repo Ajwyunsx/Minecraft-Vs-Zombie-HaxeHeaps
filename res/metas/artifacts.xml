@@ -1,0 +1,181 @@
+<artifacts>
+    <!-- Halloween -->
+    <artifact id="almanac" name="图鉴" tooltip="本场战斗每出现2种怪物，开始战斗时+25能量" sprite="mvz2:artifacts/almanac">
+        <unlock>
+            <condition required="mvz2:level.halloween_5" />
+        </unlock>
+    </artifact>
+    <artifact id="hoe" name="锄头" tooltip="消灭每场战斗的前三只敌方怪物" sprite="mvz2:artifacts/hoe">
+        <unlock>
+            <condition required="mvz2:artifact.hoe" />
+        </unlock>
+    </artifact>
+    <artifact id="dream_key" name="梦境钥匙" tooltip="对器械使用星之碎片会恢复所有耐久，并在此期间无敌" sprite="mvz2:artifacts/dream_key">
+        <unlock>
+            <condition required="mvz2:level.halloween_11" />
+        </unlock>
+    </artifact>
+    <artifact id="the_creatures_heart" name="怪物的心" tooltip="场上每有一个同类器械，该器械的能量消耗减少5" sprite="mvz2:artifacts/the_creatures_heart">
+        <unlock>
+            <condition required="mvz2:artifact.the_creatures_heart" />
+        </unlock>
+    </artifact>
+    
+    <!-- Dream -->
+    <artifact id="sweet_sleep_pillow" name="安眠枕" tooltip="友方器械每秒恢复10点耐久" sprite="mvz2:artifacts/sweet_sleep_pillow">
+        <unlock>
+            <condition required="mvz2:level.dream_2" />
+        </unlock>
+    </artifact>
+    <artifact id="pagoda_branch" name="槐树树枝" tooltip="战斗开始时获得2个星之碎片，但怪物数量+200%" sprite="mvz2:artifacts/pagoda_branch">
+        <unlock>
+            <condition required="mvz2:artifact.pagoda_branch" />
+        </unlock>
+    </artifact>
+    <artifact id="dream_butterfly" name="梦蝶" tooltip="刚放置的器械无敌3秒" sprite="mvz2:artifacts/dream_butterfly">
+        <unlock>
+            <condition required="mvz2:level.dream_11" />
+        </unlock>
+    </artifact>
+    <artifact id="dark_matter" name="暗物质" tooltip="友方器械生产效率×200%，但怪物隐形" sprite="mvz2:artifacts/dark_matter">
+        <unlock>
+            <condition required="mvz2:artifact.dark_matter" />
+        </unlock>
+    </artifact>
+    <artifact id="bottled_blackhole" name="瓶装黑洞" tooltip="每有一个蓝图空位，+10%友方器械伤害" sprite="mvz2:artifacts/bottled_blackhole">
+        <unlock>
+            <condition required="mvz2:artifact.bottled_blackhole" />
+        </unlock>
+    </artifact>
+
+    <!-- Castle -->
+    <artifact id="smart_phone" name="智能手机" tooltip="你在最后一波开始前每有10能量，关卡结束时便获得10金钱" sprite="mvz2:artifacts/smart_phone">
+        <unlock>
+            <condition required="mvz2:kourindou_visited_castle" />
+        </unlock>
+    </artifact>
+    <artifact id="inverted_mirror" name="倒置的镜子" tooltip="敌人的射弹能够击中其他敌人" sprite="mvz2:artifacts/inverted_mirror">
+        <unlock>
+            <condition required="mvz2:artifact.inverted_mirror" />
+        </unlock>
+    </artifact>
+    <artifact id="miracle_mallet_replica" name="万宝槌仿制品" tooltip="召唤万宝槌仆从击晕最前方的敌怪" sprite="mvz2:artifacts/miracle_mallet_replica">
+        <unlock>
+            <condition required="mvz2:level.castle_11" />
+        </unlock>
+    </artifact>
+    <artifact id="nether_star" name="下界之星" tooltip="每有4个星之碎片被使用，生成一个星之碎片" sprite="mvz2:artifacts/nether_star">
+        <unlock>
+            <condition required="mvz2:artifact.nether_star" />
+        </unlock>
+    </artifact>
+    <artifact id="broken_lantern" name="破灯笼" tooltip="发光的友方器械+25%生产速度和攻击速度，但×50%光照范围" sprite="mvz2:artifacts/broken_lantern">
+        <unlock>
+            <condition required="mvz2:artifact.broken_lantern" />
+        </unlock>
+    </artifact>
+
+    <!-- Mausoleum -->
+    <artifact id="manipulative_talismans" name="控制灵符" tooltip="怪物死亡并倒下时有25%的概率复活，并变为友方" sprite="mvz2:artifacts/manipulative_talismans">
+        <unlock>
+            <condition required="mvz2:level.mausoleum_3" />
+        </unlock>
+    </artifact>
+    <artifact id="greedy_vacuum" name="贪婪吸尘器" tooltip="自动收集能量掉落物和星之碎片" sprite="mvz2:artifacts/greedy_vacuum">
+        <unlock>
+            <condition required="mvz2:artifact.greedy_vacuum" />
+        </unlock>
+    </artifact>
+    <artifact id="lightbomb" name="圣光炸弹" tooltip="友方器械自爆时还会额外对所有敌人造成等同于其能量消耗的伤害" sprite="mvz2:artifacts/lightbomb">
+        <unlock>
+            <condition required="mvz2:level.mausoleum_11" />
+        </unlock>
+    </artifact>
+    <artifact id="eye_of_the_giant" name="巨人之眼" tooltip="友方器械x200%伤害，但x60%攻击速度" sprite="mvz2:artifacts/eye_of_the_giant">
+        <unlock>
+            <condition required="mvz2:artifact.eye_of_the_giant" />
+        </unlock>
+    </artifact>
+
+    <!-- Ship -->
+    <artifact id="ufo_toy" name="飞碟玩具" tooltip="拾取三个同色宝石后，再生成一个同色的宝石" sprite="mvz2:artifacts/ufo_toy">
+        <unlock>
+            <condition required="mvz2:level.ship_3" />
+        </unlock>
+    </artifact>
+    <artifact id="dowsing_rods" name="探宝棒" tooltip="击杀怪物时有25%概率掉落额外资源" sprite="mvz2:artifacts/dowsing_rods">
+        <unlock>
+            <condition required="mvz2:artifact.dowsing_rods" />
+        </unlock>
+    </artifact>
+    <artifact id="sorcerers_scroll" name="魔人经卷" tooltip="将星之碎片的效果变为格斗术" sprite="mvz2:artifacts/sorcerers_scroll">
+        <unlock>
+            <condition required="mvz2:level.ship_11" />
+        </unlock>
+    </artifact>
+    <artifact id="dragon_tooth" name="龙牙" tooltip="生命值为50%或以下的敌人受到的伤害x200%" sprite="mvz2:artifacts/dragon_tooth">
+        <unlock>
+            <condition required="mvz2:artifact.dragon_tooth" />
+        </unlock>
+    </artifact>
+    <artifact id="cow_horn" name="牛角" tooltip="一大波敌人来临后，充能所有蓝图，并使其免费15秒" sprite="mvz2:artifacts/cow_horn">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.cow_horn" />
+        </unlock>
+    </artifact>
+
+    <!-- Palace -->
+    <artifact id="control_rod" name="控制棒" tooltip="蓝图充能速度x150%，但怪物死亡后爆炸" sprite="mvz2:artifacts/control_rod">
+        <unlock>
+            <condition required="mvz2:level.palace_3" />
+        </unlock>
+    </artifact>
+    <artifact id="ghostly_cart" name="幽灵推车" tooltip="每3分钟刷新你的最终防线小车" sprite="mvz2:artifacts/ghostly_cart">
+        <unlock>
+            <condition required="mvz2:artifact.ghostly_cart" />
+        </unlock>
+    </artifact>
+    <artifact id="censer_of_forgotten" name="遗忘香炉" tooltip="每60秒眩晕所有敌怪10秒" sprite="mvz2:artifacts/censer_of_forgotten">
+        <unlock>
+            <condition required="mvz2:level.palace_11" />
+        </unlock>
+    </artifact>
+    <artifact id="broken_lock" name="损坏的挂锁" tooltip="当一个友方器械被摧毁时，生成它的蓝图掉落物，然后该制品冷却15秒" sprite="mvz2:artifacts/broken_lock">
+        <unlock>
+            <condition required="mvz2:artifact.broken_lock" />
+        </unlock>
+    </artifact>
+    <artifact id="magma_stone" name="岩浆石" tooltip="敌人受到的火焰伤害+50%" sprite="mvz2:artifacts/magma_stone">
+        <unlock>
+            <condition required="mvz2:artifact.magma_stone" />
+        </unlock>
+    </artifact>
+
+    <!-- Mountain -->
+    <artifact id="bunbunmaru_newspaper" name="文文。新闻" tooltip="每30秒，将所有蓝图的消耗在0-300之间随机" sprite="mvz2:artifacts/bunbunmaru_newspaper">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.bunbunmaru_newspaper" />
+        </unlock>
+    </artifact>
+    <artifact id="lily_platform" name="睡莲平台" tooltip="占据承载位的器械耗能-25" sprite="mvz2:artifacts/lily_platform">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.lily_platform" />
+        </unlock>
+    </artifact>
+    <artifact id="extending_arm" name="延展手臂" tooltip="友方器械伤害x75%，射程+50%" sprite="mvz2:artifacts/extending_arm">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.extending_arm" />
+        </unlock>
+    </artifact>
+    <artifact id="krakens_tentacle" name="克拉肯的触手" tooltip="友方器械攻击速度x150%，但会向随机方向发射子弹" sprite="mvz2:artifacts/krakens_tentacle">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.krakens_tentacle" />
+        </unlock>
+    </artifact>
+    <artifact id="gale_leaf" name="强风叶" tooltip="所有敌怪持续向右缓慢移动" sprite="mvz2:artifacts/gale_leaf">
+        <unlock>
+            <condition requiredGroups="mvz2:artifact.gale_leaf" />
+        </unlock>
+    </artifact>
+
+</artifacts>

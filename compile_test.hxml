@@ -1,0 +1,3 @@
+-cp src
+-main HeadlessVerify
+-hl bin/headless_verify.hl

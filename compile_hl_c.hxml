@@ -1,0 +1,8 @@
+-cp src
+-lib heaps
+-lib hldx
+-lib hlopenal
+-main Main
+-D windowSize=1024x600
+-D windowTitle=MVZ2 Heaps Port
+-hl build/hlc/mvz2.c

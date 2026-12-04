@@ -1,0 +1,159 @@
+{
+  "name": "mine_debris",
+  "nodes": [
+    {
+      "path": "Boom",
+      "name": "Boom",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/effect/boom.png",
+        "fileId": "21300000",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "Plane",
+      "name": "Plane",
+      "active": true,
+      "pos": [
+        0.0,
+        -0.050000004,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "Debris",
+      "name": "Debris",
+      "active": true,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eulerZ": 0.0,
+      "sprite": {
+        "spriteAsset": "entity/effect/mine_debris.png",
+        "fileId": "21300000",
+        "sortingOrder": 0,
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    },
+    {
+      "path": "",
+      "name": "",
+      "active": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "eulerZ": 0.0,
+      "sprite": null
+    }
+  ],
+  "particleOverrides": [
+    {
+      "looping": 0.0,
+      "lengthInSec": 0.5,
+      "ShapeModule.angle": 40.0,
+      "ForceModule.y.scalar": -5.0,
+      "ShapeModule.radius.value": 0.24,
+      "UVModule.sprites.Array.size": 5.0,
+      "InitialModule.startSize.scalar": 0.1,
+      "InitialModule.startSpeed.scalar": 3.0,
+      "EmissionModule.rateOverTime.scalar": 0.0,
+      "InitialModule.startLifetime.scalar": 1.0,
+      "EmissionModule.m_Bursts.Array.data[0].countCurve.scalar": 50.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "frankenstein_eyelight_unstable",
+  "sampleRate": 60.0,
+  "stopTime": 0.23333333,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/Body/Head/EyeLight",
+      "attribute": "m_IsActive",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        },
+        {
+          "t": 0.16667,
+          "v": 1.0
+        },
+        {
+          "t": 0.23333,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

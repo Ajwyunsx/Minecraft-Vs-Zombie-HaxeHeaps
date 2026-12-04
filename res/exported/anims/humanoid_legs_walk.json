@@ -1,0 +1,58 @@
+{
+  "name": "humanoid_legs_walk",
+  "sampleRate": 60.0,
+  "stopTime": 1.0,
+  "loopTime": true,
+  "positionCurves": [],
+  "eulerCurves": [
+    {
+      "path": "Root/Center/Main/InnerLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 25.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -25.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 25.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Center/Main/OuterLeg",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -25.0
+        },
+        {
+          "t": 0.5,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 25.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": -25.0
+        }
+      ]
+    }
+  ],
+  "scaleCurves": [],
+  "floatCurves": [],
+  "spriteCurves": []
+}

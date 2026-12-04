@@ -1,0 +1,34 @@
+{
+  "name": "dispenser_idle",
+  "sampleRate": 60.0,
+  "stopTime": 0.0,
+  "loopTime": true,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/HeadRoot",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Center/Main/ParticleFlash",
+      "attribute": "m_IsActive",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}

@@ -1,0 +1,26 @@
+# Build & Packaging Outputs
+bin/
+dist/
+build/
+.haxelib/
+*.hl
+*.js
+*.zip
+
+# Local Runtime Saves & User Settings
+mvz2_save.json
+mvz2_options.json
+mvz2_store_save.json
+mvz2_users.json
+
+# Temp & Cache Files
+res/.tmp/
+tools/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+_check.*
+.DS_Store
+Thumbs.db

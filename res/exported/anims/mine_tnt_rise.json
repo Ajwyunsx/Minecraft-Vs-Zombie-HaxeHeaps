@@ -1,0 +1,54 @@
+{
+  "name": "mine_tnt_rise",
+  "sampleRate": 60.0,
+  "stopTime": 1.0,
+  "loopTime": true,
+  "positionCurves": [
+    {
+      "path": "Root/Center/Main/Body",
+      "keys": [
+        {
+          "t": 0.0,
+          "x": 0.0,
+          "y": -0.32,
+          "z": 0.0
+        },
+        {
+          "t": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ]
+    }
+  ],
+  "eulerCurves": [],
+  "scaleCurves": [],
+  "floatCurves": [
+    {
+      "path": "Root/Dirt/Particle",
+      "attribute": "m_IsActive",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        }
+      ]
+    },
+    {
+      "path": "Root/Dirt/Sprite",
+      "attribute": "index",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0
+        },
+        {
+          "t": 0.41667,
+          "v": 5.0
+        }
+      ]
+    }
+  ],
+  "spriteCurves": []
+}
